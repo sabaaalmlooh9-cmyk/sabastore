@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>رحلات الأردن</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma;
+}
+
+body{
+background:#f4f4f4;
+color:#222;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+}
+
+.controls{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:15px;
+}
+
+button{
+padding:10px 18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+background:white;
+color:#0d6efd;
+font-weight:bold;
+}
+
+.hero{
+background:url('https://images.unsplash.com/photo-1604537466158-719b1972feb8?q=80&w=1200') center/cover;
+height:350px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+text-shadow:2px 2px 10px black;
+}
+
+.container{
+padding:40px;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:30px;
+color:#0d6efd;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card-content h2{
+color:#0d6efd;
+margin-bottom:10px;
+}
+
+.info{
+margin:8px 0;
+font-size:18px;
+}
+
+.rating{
+color:gold;
+font-size:22px;
+}
+
+.accessibility{
+background:#e9f5ff;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+font-size:16px;
+}
+
+footer{
+background:#adc1df;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>رحلات الأردن</h1>
+<p>اكتشف أجمل المناطق السياحية والرحلات داخل الأردن</p>
+
+<div class="controls">
+<button onclick="increaseFont()">تكبير الخط</button>
+<button onclick="decreaseFont()">تصغير الخط</button>
+</div>
+
+</header>
+
+<div class="hero">
+أجمل رحلات الأردن
+</div>
+
+<section class="container">
+
+<h2 class="section-title">الرحلات المتوفرة</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3?q=80&w=1200">
+
+<div class="card-content">
+<h2>البتراء</h2>
+
+<p class="info">السعر: 25 دينار</p>
+<p class="info">وقت الرحلة: 8 ساعات</p>
+
+<p class="rating">★★★★★</p>
+
+<div class="accessibility">
+مناسبة لضعف البصر<br>
+تكبير النصوص ومرشد صوتي
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548786811-dd6e453ccca7?q=80&w=1200">
+
+<div class="card-content">
+<h2>وادي رم</h2>
+
+<p class="info">السعر: 30 دينار</p>
+<p class="info">وقت الرحلة: 10 ساعات</p>
+
+<p class="rating">★★★★☆</p>
+
+<div class="accessibility">
+مسارات واضحة ومساعدة خاصة
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200">
+
+<div class="card-content">
+<h2>البحر الميت</h2>
+
+<p class="info">السعر: 15 دينار</p>
+<p class="info">وقت الرحلة: 6 ساعات</p>
+
+<p class="rating">★★★★★</p>
+
+<div class="accessibility">
+ألوان واضحة وخط كبير لسهولة القراءة
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1200">
+
+<div class="card-content">
+<h2>جرش</h2>
+
+<p class="info">السعر: 12 دينار</p>
+<p class="info">وقت الرحلة: 5 ساعات</p>
+
+<p class="rating">★★★★☆</p>
+
+<div class="accessibility">
+إمكانية الوصول بسهولة لكبار السن
+</div>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+جميع الحقوق محفوظة © رحلات الأردن 2026
+</footer>
+
+<script>
+
+function increaseFont(){
+document.body.style.fontSize = "22px";
+}
+
+function decreaseFont(){
+document.body.style.fontSize = "16px";
+}
+
+</script>
+
+</body>
+</html><!-- قسم إمكانية الوصول لضعف البصر -->
+
+<div class="accessibility-tools">
+
+<h2>إمكانية الوصول</h2>
+
+<button onclick="increaseFont()">تكبير الخط</button>
+
+<button onclick="decreaseFont()">تصغير الخط</button>
+
+<button onclick="toggleContrast()">تباين عالي</button>
+
+<button onclick="readPage()">قراءة الصفحة صوتياً</button>
+
